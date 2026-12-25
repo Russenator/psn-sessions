@@ -355,16 +355,27 @@ body{
 }
 
 /* SERVER SHUTDOWN */
-.shutdown-title {
-  display:block;
+.shutdown-content {
   margin-left:250px;
   text-align:left;
 }
 
+.shutdown-title {
+  display:block;
+}
+
 .shutdown-list {
-  margin-left:250px;
   text-align:left;
 }
+
+/* HANDY */
+@media (max-width:600px) {
+  .shutdown-content {
+    width:100%;
+    max-width:360px;
+    margin:0 auto;
+    text-align:left;
+  }
 }
 
 </style>
@@ -400,15 +411,21 @@ body{
 
   <!-- 📌 ANGEPINNTE INFO -->
 <div class="inline-info" onclick="hideInfo(this)">
-  <strong class="shutdown-title">ℹ️ Server Shutdown: ⛔⚠️ </strong>
 
-  <div class="shutdown-list">
-    <div>31.12. - NBA 2K25 (PS4/5)</div>
-    <div>31.12. - Power Rangers: Battle For The Grid (PS4)</div>
-    <div>31.12. - Pox Nora (PS4)</div>
+  <div class="shutdown-content">
+
+    <strong class="shutdown-title">
+      ℹ️ Server Shutdown:
+    </strong>
+
+    <div class="shutdown-list">
+      <div>01.12. - NBA 2K25 (PS4/5)</div>
+      <div>31.12. - NBA 2K25 (PS4/5)</div>
+      <div>31.12. - Power Rangers: Battle For The Grid (PS4)</div>
+      <div>31.12. - Pox Nora (PS4)</div>
+    </div>
+
   </div>
-</div>
-
 </div>
 
 <div class="container">
